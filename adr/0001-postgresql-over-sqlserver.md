@@ -3,6 +3,7 @@
 - **Status**: Accepted
 - **Date**: 2026-07-13
 - **Tags**: database, billing, cost, portability
+- **Note**: Example ADR (minh họa format). Sẽ thay bằng ADR thật từ kinh nghiệm thực tế.
 
 ## Context
 
